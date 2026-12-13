@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevate Holistic Healing | Restore Your Balance</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, h4, .serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .fade-in {
+            animation: fadeIn 1.5s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Custom Scrollbar for Code Block */
+        .code-scroll::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        .code-scroll::-webkit-scrollbar-track {
+            background: #1f2937;
+        }
+        .code-scroll::-webkit-scrollbar-thumb {
+            background: #4b5563; 
+            border-radius: 4px;
+        }
+        .code-scroll::-webkit-scrollbar-thumb:hover {
+            background: #6b7280; 
+        }
+
+        /* Mobile Menu Transition */
+        #mobile-menu {
+            transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+        #mobile-menu.open {
+            max-height: 400px;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-[#FDFBF7] text-stone-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="absolute w-full z-40 top-0 md:top-12">
+        <div class="container mx-auto px-6 py-6 flex justify-between items-center relative">
+            <!-- Brand -->
+            <div class="flex items-center gap-4">
+                <!-- Placeholder for logo.png -->
+                <img src="logo.png" onerror="this.src='https://placehold.co/100x100/teal/white?text=Logo'" class="w-14 h-14 rounded-full shadow-md object-cover bg-white ring-2 ring-stone-100" alt="Elevate Logo">
+                <div>
+                    <!-- Updated Brand Typography -->
+                    <h1 class="serif text-3xl font-bold tracking-wide bg-gradient-to-r from-teal-900 to-stone-600 bg-clip-text text-transparent">Elevate</h1>
+                    <p class="text-[10px] uppercase tracking-[0.25em] text-stone-500 font-medium ml-0.5">Holistic Healing</p>
+                </div>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-600">
+                <a href="#about" class="hover:text-teal-800 transition-colors">About</a>
+                <a href="#approach" class="hover:text-teal-800 transition-colors">My Approach</a>
+                <!-- Updated Menu Text -->
+                <a href="#offerings" class="hover:text-teal-800 transition-colors">Enhanced Offerings</a>
+                <a href="#faq" class="hover:text-teal-800 transition-colors">FAQ</a>
+                <a href="#testimonials" class="hover:text-teal-800 transition-colors">Testimonials</a>
+                <a href="#contact" class="px-6 py-2 bg-teal-800 text-white rounded-full hover:bg-teal-900 transition-all shadow-md border border-white/20">Book Session</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-stone-800 focus:outline-none bg-white/50 p-2 rounded-full backdrop-blur-sm">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="md:hidden bg-white/95 backdrop-blur-md border-b border-stone-200 shadow-lg absolute w-full z-50">
+            <div class="flex flex-col items-center gap-4 py-6 text-stone-700 font-medium">
+                <a href="#about" class="hover:text-teal-800 transition-colors" onclick="toggleMobileMenu()">About</a>
+                <a href="#approach" class="hover:text-teal-800 transition-colors" onclick="toggleMobileMenu()">My Approach</a>
+                <a href="#offerings" class="hover:text-teal-800 transition-colors" onclick="toggleMobileMenu()">Enhanced Offerings</a>
+                <a href="#faq" class="hover:text-teal-800 transition-colors" onclick="toggleMobileMenu()">FAQ</a>
+                <a href="#testimonials" class="hover:text-teal-800 transition-colors" onclick="toggleMobileMenu()">Testimonials</a>
+                <a href="#contact" class="px-6 py-2 bg-teal-800 text-white rounded-full hover:bg-teal-900 transition-all shadow-md" onclick="toggleMobileMenu()">Book Session</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Parallax Wide Angle Effect -->
+    <header class="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden bg-fixed bg-center bg-cover bg-no-repeat" 
+            style="background-image: url('hero.png'); background-color: #e5e5e5;">
+        
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-r from-[#FDFBF7]/90 via-[#FDFBF7]/50 to-transparent"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 container mx-auto px-6 grid md:grid-cols-2 pt-20">
+            <div class="fade-in">
+                <span class="inline-block py-1 px-3 border border-teal-600 text-teal-800 rounded-full text-xs font-semibold uppercase tracking-widest mb-4 bg-teal-50/80 backdrop-blur-sm">
+                    Rebalance • Restore • Renew
+                </span>
+                <h2 class="text-5xl md:text-7xl serif font-light text-stone-900 mb-6 leading-tight drop-shadow-sm">
+                    Healing the <br>
+                    <span class="italic text-teal-800 font-normal">Invisible Roots</span> <br>
+                    of Stress.
+                </h2>
+                <p class="text-lg text-stone-800 font-medium mb-8 max-w-md leading-relaxed drop-shadow-sm">
+                    A holistic sanctuary to recalibrate your nervous system and find deep, restorative peace. Step out of the "fight or flight" and into your natural state of harmony.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="px-8 py-4 bg-teal-800 text-white rounded-full text-center hover:bg-teal-900 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1 border border-white/20">
+                        Begin Your Journey
+                    </a>
+                    <a href="#approach" class="px-8 py-4 bg-white/80 backdrop-blur-sm border border-stone-400 text-stone-700 rounded-full text-center hover:bg-white hover:border-transparent hover:shadow-md transition-all">
+                        Learn How It Works
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Intro / About Section -->
+    <section id="about" class="py-24 bg-white relative">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-12 items-start">
+                <!-- LHS: Image Only - Removed 'sticky' to fix mobile scrolling issue -->
+                <div class="md:col-span-5 relative group">
+                    <div class="absolute top-4 -left-4 w-full h-full border-2 border-teal-100 rounded-2xl z-0 transition-transform group-hover:translate-x-2 group-hover:translate-y-2"></div>
+                    <!-- Placeholder for about.png - Portrait Aspect Ratio [3/4] -->
+                    <img src="about.jpg" onerror="this.src='https://placehold.co/600x800/f0f9ff/0f766e?text=Healing+Hands'" alt="Healing Hands" class="relative z-10 w-full rounded-2xl shadow-xl object-cover aspect-[3/4]">
+                </div>
+
+                <!-- RHS: Text & Credentials -->
+                <div class="md:col-span-7">
+                    <h3 class="serif text-4xl text-stone-800 mb-6">From Physical Sight to Inner Vision</h3>
+                    <div class="space-y-6 text-stone-600 leading-relaxed text-lg">
+                        <p>
+                            Hello, I’m <strong>Divya</strong>. For over 20 years, I worked as an optometrist, helping people correct their physical vision. But as my career progressed, I realized that many people were struggling with their <em>internal vision</em>—blocked by stress, limiting beliefs, and emotional exhaustion.
+                        </p>
+                        <p>
+                            This led me to reconnect with my healing roots. Even as a child, I felt a magnetic pull toward energy work—a curiosity that fully awakened in my 20s during Tai Chi and Qi Gong classes. When I finally trained as a Reiki practitioner, I found the tools to address the energetic body.
+                        </p>
+                        <p>
+                            However, I knew that for lasting change, we also have to address the mind. This is where <strong>NLP (Neuro-Linguistic Programming)</strong> and Coaching became the final pieces of the puzzle.
+                        </p>
+                        <p>
+                            I went from helping people see the world more clearly to helping them see themselves more clearly. Tapping into this combination of energy and mindset has changed my life—and it has helped save me. Now, I offer a holistic <strong>'Full Vision'</strong> approach to help you heal, grow, and move forward with clarity.
+                        </p>
+                    </div>
+                    
+                    <!-- Credentials Box (Moved Back to Right Side) -->
+                    <div class="mt-10 bg-stone-50 p-6 rounded-xl border border-stone-100">
+                        <h4 class="serif text-lg text-teal-800 mb-4 border-b border-stone-200 pb-2">Professional Qualifications</h4>
+                        <ul class="space-y-3 text-sm text-stone-600">
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-teal-600 text-lg mt-0.5">school</span>
+                                <div>
+                                    <strong>Reiki Academy London:</strong> Trained under world-renowned Reiki Master Torsten A. Lange, bridging traditional Usui lineage with modern scientific understanding.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-teal-600 text-lg mt-0.5">psychology</span>
+                                <div>
+                                    <strong>Certified Holistic Coach & NLP Practitioner:</strong> Trained in advanced success psychology and mindset frameworks to help you break through limiting beliefs.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-teal-600 text-lg mt-0.5">medical_services</span>
+                                <div>
+                                    <strong>20+ Years Clinical Experience:</strong> A background in healthcare that ensures every session is grounded, safe, and professional.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: Science & Origins -->
+    <section id="science" class="py-24 bg-teal-900 text-teal-50 relative overflow-hidden">
+        <!-- Abstract Background -->
+        <div class="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid md:grid-cols-2 gap-16 items-start">
+                <div>
+                    <span class="text-teal-400 uppercase tracking-widest text-xs font-bold mb-4 block">Ancient Wisdom & Modern Physics</span>
+                    <h2 class="serif text-4xl mb-8 text-white">Understanding the Energy</h2>
+                    
+                    <!-- Increased vertical spacing (space-y-10) for better layout balance -->
+                    <div class="space-y-10">
+                        <div>
+                            <h4 class="text-2xl serif text-teal-200 mb-3">The Origins: A Time-Tested Technique</h4>
+                            <!-- Increased font size to text-lg -->
+                            <p class="text-teal-100 text-lg leading-relaxed">
+                                Systematized in the early 1900s by Mikao Usui, Reiki is a method for tapping into the body’s natural life-force energy. Usui’s teachings were based on the understanding that when our "vital energy" is high, we are capable of health and happiness. Today, it is used in hospitals globally as a complementary path to wellness.
+                            </p>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-2xl serif text-teal-200 mb-3">The Science of "Rest & Repair"</h4>
+                            <!-- Increased font size to text-lg -->
+                            <p class="text-teal-100 text-lg leading-relaxed">
+                                Most of us live in "Sympathetic" mode—high-stress, fight-or-flight. Reiki shifts your body into the <strong>Parasympathetic</strong> state ("Rest and Digest"). When your nervous system relaxes this deeply, your body’s natural healing mechanisms finally switch on to repair your system at a cellular level.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-2xl serif text-teal-200 mb-3">Resonance & Frequency</h4>
+                            <!-- Increased font size to text-lg -->
+                            <p class="text-teal-100 text-lg leading-relaxed">
+                                Everything in our bodies operates at a specific frequency. When overwhelmed, these frequencies become "static." During a session, I act as a stabilizer. Through a process called <em>entrainment</em>, your body’s bio-field tunes itself to my steady frequency, similar to how two clocks on a wall eventually swing in rhythm.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="space-y-8">
+                    <!-- Key Health Benefits Box -->
+                    <div class="bg-white/10 backdrop-blur-md p-8 rounded-xl border border-white/10 shadow-2xl">
+                        <h4 class="serif text-2xl text-white mb-6">Key Health Benefits</h4>
+                        <p class="text-teal-100 text-base mb-6">
+                            Reiki is a non-invasive complementary therapy that supports the body’s natural ability to heal. It is widely used to improve quality of life and manage symptoms.
+                        </p>
+                        <ul class="space-y-4 text-base text-teal-50">
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-teal-300 text-xl mt-0.5">spa</span>
+                                <div>
+                                    <strong>Stress & Anxiety Relief:</strong> Lowers cortisol and calms the nervous system.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-teal-300 text-xl mt-0.5">healing</span>
+                                <div>
+                                    <strong>Pain Management:</strong> Reduces perception of pain (arthritis, migraines, post-surgery).
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-teal-300 text-xl mt-0.5">bedtime</span>
+                                <div>
+                                    <strong>Improved Sleep:</strong> Regulates sleep patterns and addresses insomnia.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-teal-300 text-xl mt-0.5">psychology</span>
+                                <div>
+                                    <strong>Mental Wellbeing:</strong> Complements treatments for depression/trauma by promoting resilience.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-teal-300 text-xl mt-0.5">favorite</span>
+                                <div>
+                                    <strong>Heart Health & Recovery:</strong> Can lower blood pressure and accelerate physical healing.
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="mt-6 pt-6 border-t border-teal-800/50">
+                            <p class="text-sm text-teal-300 italic">
+                                *Reiki is a complementary therapy, meaning it works alongside conventional medical treatments (like those provided by the NHS) rather than replacing them.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Quote Box -->
+                    <div class="bg-white/5 backdrop-blur-sm p-6 rounded-xl border border-white/5">
+                        <span class="material-symbols-outlined text-4xl text-teal-300 mb-4">bolt</span>
+                        <p class="serif text-xl italic text-white mb-4">
+                            "I view Reiki as a vital tool for regulating the body's 'internal electrical system'—allowing the mind and body to return to a state of clear, focused balance."
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-full bg-teal-200 flex items-center justify-center text-teal-900 font-bold serif text-xs">D</div>
+                            <span class="text-xs font-medium tracking-widest uppercase text-teal-200">Divya • Elevate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Benefits Section -->
+    <section id="approach" class="py-24 bg-[#F5F5F4]">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-teal-600 uppercase tracking-widest text-xs font-bold mb-2 block">The Philosophy</span>
+                <h2 class="serif text-4xl text-stone-900 mb-4">Core Benefits</h2>
+                <p class="text-stone-600">Reiki bridges the gap where traditional methods sometimes stop, addressing the root energetic cause.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 group cursor-default">
+                    <div class="w-16 h-16 mb-6 rounded-full bg-teal-50 flex items-center justify-center group-hover:bg-teal-100 transition-colors">
+                        <!-- Placeholder for benefit-balance.png -->
+                        <img src="benefit-balance.png" onerror="this.src='https://placehold.co/64x64/ccfbf1/0f766e?text=B'" class="w-12 h-12 rounded-full object-cover opacity-80 mix-blend-multiply" alt="Balance">
+                    </div>
+                    <h3 class="serif text-2xl text-stone-800 mb-3">Nervous System Reset</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        Reiki gently signals your brain to switch from survival mode to "rest and digest," lowering cortisol and allowing deep cellular repair to begin.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 group cursor-default">
+                    <div class="w-16 h-16 mb-6 rounded-full bg-amber-50 flex items-center justify-center group-hover:bg-amber-100 transition-colors">
+                         <!-- Placeholder for benefit-cleansing.png -->
+                        <img src="benefit-cleansing.png" onerror="this.src='https://placehold.co/64x64/fef3c7/b45309?text=C'" class="w-12 h-12 rounded-full object-cover opacity-80 mix-blend-multiply" alt="Cleansing">
+                    </div>
+                    <h3 class="serif text-2xl text-stone-800 mb-3">Releasing Patterns</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        Stress often manifests as negative habits. By balancing your energy, Reiki provides the clarity needed to break cycles of addiction or thought loops.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 group cursor-default">
+                    <div class="w-16 h-16 mb-6 rounded-full bg-indigo-50 flex items-center justify-center group-hover:bg-indigo-100 transition-colors">
+                         <!-- Placeholder for benefit-ancestral.png -->
+                        <img src="benefit-ancestral.png" onerror="this.src='https://placehold.co/64x64/e0e7ff/4338ca?text=A'" class="w-12 h-12 rounded-full object-cover opacity-80 mix-blend-multiply" alt="Ancestral">
+                    </div>
+                    <h3 class="serif text-2xl text-stone-800 mb-3">Generational Healing</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        We often carry the emotional weight of those before us. Energy work helps clear deep-seated ancestral blockages, allowing you to move forward on your own path.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: Expanded Offerings (Remote & Crystals) -->
+    <section id="offerings" class="py-24 bg-white relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-teal-600 uppercase tracking-widest text-xs font-bold mb-2 block">Specialized Sessions</span>
+                <h2 class="serif text-4xl text-stone-900">Expanded Offerings</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Remote Reiki -->
+                <div class="bg-stone-50 rounded-3xl p-8 md:p-12 border border-stone-100 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full bg-teal-100 flex items-center justify-center text-teal-700">
+                            <span class="material-symbols-outlined">wifi</span>
+                        </div>
+                        <h3 class="serif text-2xl text-stone-800">Remote Reiki</h3>
+                    </div>
+                    <h4 class="font-bold text-sm uppercase tracking-wide text-teal-800 mb-4">Healing Without Boundaries</h4>
+                    <p class="text-stone-600 leading-relaxed mb-6">
+                        Just like a mobile signal, energy doesn't need a physical wire to travel. Using advanced distance protocols mastered at the Reiki Academy London, I offer remote sessions that are just as potent as in-person treatments.
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-teal-600 text-sm mt-1">check_circle</span>
+                            <span class="text-sm text-stone-600"><strong>Zero Travel:</strong> Integrate healing immediately without London traffic.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-teal-600 text-sm mt-1">check_circle</span>
+                            <span class="text-sm text-stone-600"><strong>Total Comfort:</strong> Receive energy in your own bed, where your nervous system is most relaxed.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-teal-600 text-sm mt-1">check_circle</span>
+                            <span class="text-sm text-stone-600"><strong>Global Access:</strong> Maintain alignment whether you are in Pinner or Paris.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Crystal Reiki -->
+                <div class="bg-stone-50 rounded-3xl p-8 md:p-12 border border-stone-100 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center text-purple-700">
+                            <span class="material-symbols-outlined">diamond</span>
+                        </div>
+                        <h3 class="serif text-2xl text-stone-800">Integrated Crystal Reiki</h3>
+                    </div>
+                    <h4 class="font-bold text-sm uppercase tracking-wide text-purple-900 mb-4">Frequency & Focus</h4>
+                    <p class="text-stone-600 leading-relaxed mb-6">
+                        To enhance the depth of our work, I can incorporate high-frequency crystals into your session. These natural elements act as energetic "amplifiers" and "anchors."
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-purple-600 text-sm mt-1">auto_awesome</span>
+                            <span class="text-sm text-stone-600"><strong>Amplification:</strong> Stones match your goals (clarity, resilience) to focus the flow of Reiki to blocked areas.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-purple-600 text-sm mt-1">anchor</span>
+                            <span class="text-sm text-stone-600"><strong>Sensory Anchors:</strong> Following mindset work, a crystal serves as a physical reminder of your breakthroughs, anchoring that empowered state.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Silent Healing Section -->
+    <section class="py-24 bg-teal-900 text-teal-50 relative overflow-hidden">
+        <!-- Abstract Background -->
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-teal-800/30 blur-3xl rounded-full translate-x-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-1/3 h-full bg-stone-900/20 blur-3xl rounded-full -translate-x-1/2"></div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="md:w-1/2">
+                    <h2 class="serif text-4xl md:text-5xl mb-6 text-white">Healing Without Words</h2>
+                    <p class="text-teal-100 text-lg mb-6 leading-relaxed">
+                        One of the most profound aspects of Reiki is that it respects your privacy. <strong>You do not need to retell your story to heal from it.</strong>
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-4">
+                            <span class="material-symbols-outlined text-teal-300 mt-1">blur_on</span>
+                            <div>
+                                <h4 class="font-bold text-white font-sans text-lg">The Intuitive Scan</h4>
+                                <p class="text-sm text-teal-200">I identify where your body holds tension, often finding blockages you haven't even verbalized.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <span class="material-symbols-outlined text-teal-300 mt-1">front_hand</span>
+                            <div>
+                                <h4 class="font-bold text-white font-sans text-lg">Non-Invasive Touch</h4>
+                                <p class="text-sm text-teal-200">You remain fully clothed. Healing is performed via light touch or hovering hands, creating a safe, comfortable space.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Quote Card -->
+                <div class="md:w-1/2 w-full">
+                    <div class="bg-white/10 backdrop-blur-md p-10 rounded-xl border border-white/10 shadow-2xl">
+                        <span class="material-symbols-outlined text-4xl text-teal-300 mb-4">format_quote</span>
+                        <p class="serif text-2xl italic text-white mb-6">
+                            "When the body enters this deep state of physiological relaxation, its natural self-repair mechanisms can finally function efficiently."
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-teal-200 flex items-center justify-center text-teal-900 font-bold serif">D</div>
+                            <span class="text-sm font-medium tracking-widest uppercase">Divya • Founder</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: FAQ -->
+    <section id="faq" class="py-24 bg-[#FDFBF7]">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center mb-16">
+                <!-- Updated Heading Text -->
+                <span class="text-teal-600 uppercase tracking-widest text-xs font-bold mb-2 block">FAQ</span>
+                <h2 class="serif text-4xl text-stone-900">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Question 1 -->
+                <div class="border-b border-stone-200 pb-8">
+                    <h3 class="serif text-2xl text-stone-800 mb-3">1. I’m not a spiritual person. Does Reiki still work?</h3>
+                    <p class="text-stone-600 leading-relaxed">
+                        Absolutely. Reiki doesn't require "faith" or a specific belief system to be effective. Much like you don't need to believe in gravity for it to hold you to the earth, Reiki works on a physiological level. It is essentially a tool for nervous system regulation.
+                    </p>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="border-b border-stone-200 pb-8">
+                    <h3 class="serif text-2xl text-stone-800 mb-3">2. Is there any scientific evidence for Reiki?</h3>
+                    <p class="text-stone-600 leading-relaxed">
+                        Yes. Clinical studies have shown that Reiki can significantly reduce cortisol and improve heart rate variability (HRV). Because of these measurable benefits, Reiki is now offered as a complementary therapy in medical institutions like the Mayo Clinic and UCLH.
+                    </p>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="border-b border-stone-200 pb-8">
+                    <h3 class="serif text-2xl text-stone-800 mb-3">3. What am I actually feeling when I feel "heat" or "tingling"?</h3>
+                    <p class="text-stone-600 leading-relaxed">
+                        This is the body’s response to a shift in bio-magnetic frequency. As the body moves into a restorative state, blood flow increases and the "fascia" relaxes, often creating warmth or tingling as the internal "electrical system" recalibrates.
+                    </p>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="border-b border-stone-200 pb-8">
+                    <h3 class="serif text-2xl text-stone-800 mb-3">4. How is this different from a massage?</h3>
+                    <p class="text-stone-600 leading-relaxed">
+                        While massage physically manipulates muscle, Reiki focuses on the underlying energetic state without physical pressure. It addresses the "root cause" of tension—the stress response in the brain—allowing the body to relax from the inside out.
+                    </p>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="border-b border-stone-200 pb-8">
+                    <h3 class="serif text-2xl text-stone-800 mb-3">5. As an Optometrist, why do you offer Reiki?</h3>
+                    <p class="text-stone-600 leading-relaxed">
+                        In my clinical career, I saw how internal pressure affects physical health. By combining science with Reiki and NLP, I offer a holistic approach—helping you clear the "mental fog" and physical stress simultaneously.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: Testimonials -->
+    <section id="testimonials" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-teal-600 uppercase tracking-widest text-xs font-bold mb-2 block">Kind Words</span>
+                <h2 class="serif text-4xl text-stone-900">What Clients Say</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="p-8 bg-stone-50 rounded-2xl relative">
+                    <span class="material-symbols-outlined text-4xl text-teal-200 absolute top-6 left-6">format_quote</span>
+                    <p class="text-stone-600 text-sm leading-relaxed mb-6 mt-6 relative z-10">
+                        "I highly recommend these remote Reiki sessions. I suffer from rheumatoid arthritis, and during a severe flare-up, I asked for a distance healing session. The relief was truly remarkable. My symptoms reduced significantly, and I felt so much lighter and more energetic. I am incredibly grateful!"
+                    </p>
+                    <div>
+                        <h4 class="serif text-xl text-stone-800">Bela</h4>
+                        <p class="text-xs text-stone-500 uppercase tracking-wide">Dubai</p>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="p-8 bg-stone-50 rounded-2xl relative">
+                    <span class="material-symbols-outlined text-4xl text-teal-200 absolute top-6 left-6">format_quote</span>
+                    <p class="text-stone-600 text-sm leading-relaxed mb-6 mt-6 relative z-10">
+                        "From the moment I arrived, her warm welcome made me feel completely at home. The decor, ambience and music were so soothing and left me feeling at ease straight away. Divya’s energy could be felt deep inside me... as someone who often seeks out Reiki, I can attest to her exceptional quality."
+                    </p>
+                    <div>
+                        <h4 class="serif text-xl text-stone-800">Ushma</h4>
+                        <p class="text-xs text-stone-500 uppercase tracking-wide">Watford</p>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="p-8 bg-stone-50 rounded-2xl relative">
+                    <span class="material-symbols-outlined text-4xl text-teal-200 absolute top-6 left-6">format_quote</span>
+                    <p class="text-stone-600 text-sm leading-relaxed mb-6 mt-6 relative z-10">
+                        "I had a session with Divya and it was a genuinely grounding experience. I definitely felt a distinct, calming energy, particularly around my forehead area, which really helped clear my mind. I left feeling far more peaceful and centred than when I arrived. A wonderful way to reset and recharge."
+                    </p>
+                    <div>
+                        <h4 class="serif text-xl text-stone-800">Tej</h4>
+                        <p class="text-xs text-stone-500 uppercase tracking-wide">Harrow</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: Session Details -->
+    <section class="py-16 bg-[#FDFBF7] border-t border-stone-200">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-x divide-stone-200/50">
+                    <div class="p-4">
+                        <span class="block text-teal-600 font-bold text-xs uppercase tracking-widest mb-2">Duration</span>
+                        <span class="serif text-2xl text-stone-800">60 Mins</span>
+                    </div>
+                    <div class="p-4">
+                        <span class="block text-teal-600 font-bold text-xs uppercase tracking-widest mb-2">Format</span>
+                        <span class="serif text-2xl text-stone-800">In-Person/Remote</span>
+                    </div>
+                    <div class="p-4">
+                        <span class="block text-teal-600 font-bold text-xs uppercase tracking-widest mb-2">Setting</span>
+                        <span class="serif text-2xl text-stone-800">Private</span>
+                    </div>
+                    <div class="p-4">
+                        <span class="block text-teal-600 font-bold text-xs uppercase tracking-widest mb-2">Attire</span>
+                        <span class="serif text-2xl text-stone-800">Clothed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: Pricing & Packages -->
+    <section id="pricing" class="py-24 bg-white relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-teal-600 uppercase tracking-widest text-xs font-bold mb-2 block">Your Investment</span>
+                <h2 class="serif text-4xl text-stone-900">Session Packages</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto items-center">
+                <!-- Package 1 -->
+                <div class="bg-stone-50 rounded-3xl p-8 shadow-sm hover:shadow-md transition-shadow border border-stone-100 flex flex-col h-full">
+                    <h4 class="font-bold text-xs uppercase tracking-widest text-teal-700 mb-2">Restore & Reset</h4>
+                    <h3 class="serif text-3xl text-stone-900 mb-4">Single Session <span class="block text-teal-600 mt-2 font-sans font-medium text-4xl">£60</span></h3>
+                    <p class="text-stone-600 text-sm leading-relaxed mb-8 flex-grow">
+                        Perfect for a one-off tune-up, targeted stress relief, or exploring Reiki for the first time. A calming, one-hour session to clear blockages and reset your nervous system.
+                    </p>
+                    <a href="#contact" class="block w-full py-3 bg-white border border-stone-200 text-stone-800 font-medium rounded-lg hover:border-teal-600 hover:text-teal-800 transition-all text-center">Book Now</a>
+                </div>
+
+                <!-- Package 2 (Highlighted) -->
+                <div class="bg-teal-900 text-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-shadow flex flex-col relative transform md:-translate-y-4 h-full border border-teal-800">
+                    <span class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-teal-200 text-teal-900 text-[10px] font-bold uppercase tracking-widest py-1 px-4 rounded-full shadow-sm">Most Popular</span>
+                    <h4 class="font-bold text-xs uppercase tracking-widest text-teal-300 mb-2">The Transformation Path</h4>
+                    <h3 class="serif text-3xl text-white mb-4">Deep Healing <span class="block text-white mt-2 font-sans font-medium text-4xl">£200 <span class="text-sm font-normal text-teal-200 uppercase tracking-widest">/ 4 Sessions</span></span></h3>
+                    <p class="text-teal-50 text-sm leading-relaxed mb-8 flex-grow">
+                        Ideal for addressing deeper stress and bringing your body back into balance. Commit to a series of four sessions to work through deep-seated tension and experience sustained relief.
+                    </p>
+                    <a href="#contact" class="block w-full py-3 bg-teal-400 text-teal-950 font-medium rounded-lg hover:bg-teal-300 transition-all text-center shadow-md">Book Now</a>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="bg-stone-50 rounded-3xl p-8 shadow-sm hover:shadow-md transition-shadow border border-stone-100 flex flex-col h-full">
+                    <h4 class="font-bold text-xs uppercase tracking-widest text-teal-700 mb-2">Total Wellness Journey</h4>
+                    <h3 class="serif text-3xl text-stone-900 mb-4">Transformation <span class="block text-teal-600 mt-2 font-sans font-medium text-4xl">£285 <span class="text-sm font-normal text-stone-400 uppercase tracking-widest">/ 6 Sessions</span></span></h3>
+                    <p class="text-stone-600 text-sm leading-relaxed mb-8 flex-grow">
+                        Designed for profound shifts, chronic stress relief, and major life transitions. A dedicated container for ongoing healing, allowing us to gently peel back layers of tension over time.
+                    </p>
+                    <a href="#contact" class="block w-full py-3 bg-white border border-stone-200 text-stone-800 font-medium rounded-lg hover:border-teal-600 hover:text-teal-800 transition-all text-center">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="py-24 bg-[#FDFBF7] relative">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center mb-12">
+                <h2 class="serif text-4xl text-stone-900 mb-4">Begin Your Restoration</h2>
+                <p class="text-stone-600 max-w-xl mx-auto">
+                    I am currently opening my books for new sessions. Whether you need stress relief, clarity, or simply a moment of peace, I am here to support you.
+                </p>
+            </div>
+
+            <div class="bg-[#FDFBF7] p-8 md:p-12 rounded-3xl shadow-lg border border-stone-100">
+                <form class="space-y-6" action="https://formspree.io/f/mzdezkdg" method="POST">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-widest text-stone-500">Name</label>
+                            <input type="text" name="name" placeholder="Your Name" class="w-full px-4 py-3 bg-white border border-stone-200 rounded-lg focus:outline-none focus:border-teal-600 focus:ring-1 focus:ring-teal-600 transition-all" required>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-widest text-stone-500">Email</label>
+                            <input type="email" name="email" placeholder="email@address.com" class="w-full px-4 py-3 bg-white border border-stone-200 rounded-lg focus:outline-none focus:border-teal-600 focus:ring-1 focus:ring-teal-600 transition-all" required>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-widest text-stone-500">WhatsApp / Phone Number (Optional)</label>
+                        <input type="tel" name="phone" placeholder="e.g. 07123 456789" class="w-full px-4 py-3 bg-white border border-stone-200 rounded-lg focus:outline-none focus:border-teal-600 focus:ring-1 focus:ring-teal-600 transition-all">
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-widest text-stone-500">What brings you to Reiki?</label>
+                        <textarea name="message" rows="4" placeholder="Tell me a bit about what you're looking for..." class="w-full px-4 py-3 bg-white border border-stone-200 rounded-lg focus:outline-none focus:border-teal-600 focus:ring-1 focus:ring-teal-600 transition-all"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 bg-teal-800 text-white font-medium rounded-lg hover:bg-teal-900 transition-all shadow-md flex justify-center items-center gap-2">
+                        <span>Request a Session</span>
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </button>
+                </form>
+            </div>
+            
+            <div class="mt-12 flex flex-col md:flex-row justify-center items-center gap-8 text-center md:text-left">
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest text-stone-400 mb-1">Email</p>
+                    <a href="mailto:divyamehtashah@gmail.com" class="text-stone-700 hover:text-teal-700 font-medium">divyamehtashah@gmail.com</a>
+                </div>
+                <div class="hidden md:block w-px h-8 bg-stone-200"></div>
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest text-stone-400 mb-1">WhatsApp / Call</p>
+                    <a href="https://wa.me/447887654815" class="text-stone-700 hover:text-teal-700 font-medium">+44 7887 654815</a>
+                </div>
+            </div>
+            <p class="text-center text-xs text-stone-400 mt-8">Based in Pinner, London • Private, Serene Treatment Space</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-stone-400 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center gap-2 mb-6">
+                <span class="material-symbols-outlined text-teal-600 text-3xl">spa</span>
+                <span class="serif text-2xl text-stone-200 tracking-wider">Elevate</span>
+            </div>
+            <div class="flex justify-center gap-8 mb-8 text-sm font-medium">
+                <a href="#about" class="hover:text-teal-400 transition-colors">About</a>
+                <a href="#approach" class="hover:text-teal-400 transition-colors">Approach</a>
+                <a href="#offerings" class="hover:text-teal-400 transition-colors">Offerings</a>
+                <a href="#contact" class="hover:text-teal-400 transition-colors">Contact</a>
+            </div>
+            <p class="text-xs text-stone-600">
+                © 2026 Divya Mehta Shah. All rights reserved. <br>
+                Certified Reiki Practitioner &amp; Holistic Wellness.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('open');
+        }
+
+        if(mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        }
+    </script>
+</body>
+</html>
