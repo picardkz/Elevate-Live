@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health &amp; Wellbeing Coaching | Elevate Holistic – Elevate Yourself with Divya</title>
+    <meta name="description" content="Personalised 1-to-1 health and wellbeing coaching with Divya at Elevate Holistic. Book your complimentary 30-minute discovery call with zero sales pressure.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 88px;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        h1, h2, h3, h4, .serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Clean FAQ accordion chevron */
+        details summary::-webkit-details-marker {
+            display: none;
+        }
+        details[open] .faq-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-[#FDFBF7] text-stone-800 antialiased">
+
+    <!-- Minimalist Sticky Navbar -->
+    <nav class="sticky top-0 z-50 bg-[#FDFBF7]/95 backdrop-blur-md border-b border-stone-200/70">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center gap-4">
+            <!-- Brand & Back Link -->
+            <div class="flex items-center gap-5 sm:gap-7">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <img src="logo.png" onerror="this.src='https://placehold.co/100x100/0f766e/white?text=EH'" class="w-11 h-11 md:w-12 md:h-12 rounded-full shadow-md object-cover bg-white ring-2 ring-stone-100" alt="Elevate Holistic Logo">
+                    <div>
+                        <span class="block serif text-2xl md:text-3xl font-semibold tracking-wide bg-gradient-to-r from-teal-900 to-stone-600 bg-clip-text text-transparent leading-none">Elevate Holistic</span>
+                        <span class="block text-[10px] uppercase tracking-[0.22em] text-stone-500 font-medium mt-1">Holistic Wellbeing</span>
+                    </div>
+                </a>
+                <a href="index.html" class="hidden sm:inline-flex items-center gap-1.5 text-xs md:text-sm font-medium text-stone-500 hover:text-teal-800 transition-colors border-l border-stone-200 pl-5">
+                    <span>&larr; Back to Main Site</span>
+                </a>
+            </div>
+
+            <!-- Single Primary CTA -->
+            <div class="flex items-center gap-3">
+                <a href="#book-call" class="px-4 sm:px-6 py-2.5 bg-teal-800 text-white text-xs sm:text-sm font-medium rounded-full hover:bg-teal-900 transition-all shadow-md border border-white/20 whitespace-nowrap">
+                    Book Free Discovery Call
+                </a>
+            </div>
+        </div>
+        <!-- Mobile Back Link Strip -->
+        <div class="sm:hidden border-t border-stone-200/60 bg-white/80 px-6 py-2">
+            <a href="index.html" class="inline-flex items-center gap-1 text-xs font-medium text-stone-600 hover:text-teal-800">
+                &larr; Back to Main Site
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-16 md:py-24 bg-[#FDFBF7] relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-teal-50/50 blur-3xl rounded-full translate-x-1/3 pointer-events-none"></div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-14 items-center max-w-6xl mx-auto">
+                <!-- Left Copy -->
+                <div class="lg:col-span-7 fade-in">
+                    <span class="inline-block py-1.5 px-4 border border-teal-700/35 text-teal-900 rounded-full text-xs font-semibold uppercase tracking-[0.18em] mb-6 bg-teal-50/90">
+                        Health &amp; Wellbeing Coaching &bull; Elevate Yourself with Divya
+                    </span>
+                    <h1 class="serif text-4xl sm:text-5xl md:text-6xl font-light text-stone-900 mb-6 leading-[1.08]">
+                        Make Time for Yourself.<br>
+                        Build Healthier Habits.<br>
+                        <span class="italic text-teal-800 font-normal">Create Changes That Last.</span>
+                    </h1>
+                    <p class="text-base sm:text-lg text-stone-600 leading-relaxed mb-9 max-w-xl">
+                        Personalised 1-to-1 wellbeing coaching supporting women in their 40s and beyond (and all adults) who feel overwhelmed, put themselves last, and want practical support to turn good intentions into sustainable action.
+                    </p>
+
+                    <div class="flex flex-col items-start gap-3">
+                        <a href="#book-call" class="inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-teal-800 text-white text-sm sm:text-base font-medium rounded-full hover:bg-teal-900 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                            <span>Book Your Complimentary Discovery Call</span>
+                            <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                        </a>
+                        <p class="text-xs sm:text-sm text-stone-500 font-medium pl-1">
+                            Free 30-minute chat &bull; No obligation &bull; Zero sales pressure
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Portrait -->
+                <div class="lg:col-span-5 relative group max-w-md mx-auto lg:max-w-none w-full">
+                    <div class="absolute top-4 -right-4 w-full h-full border-2 border-teal-100 rounded-3xl z-0 transition-transform group-hover:translate-x-1.5 group-hover:translate-y-1.5"></div>
+                    <img src="about.jpg" onerror="this.src='https://placehold.co/600x760/f0f9ff/0f766e?text=Divya+Coaching'" alt="Divya, Health and Wellbeing Coach at Elevate Holistic" class="relative z-10 w-full rounded-3xl shadow-xl object-cover aspect-[4/5]">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- What Is a Complimentary Discovery Call? -->
+    <section class="py-20 bg-white border-y border-stone-200/70">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-teal-700 uppercase tracking-widest text-xs font-bold mb-2 block">Your First Step</span>
+                <h2 class="serif text-4xl md:text-5xl text-stone-900 mb-4">What Is a Complimentary Discovery Call?</h2>
+                <p class="text-stone-600 text-base leading-relaxed">
+                    A relaxed, confidential 30-minute conversation to get to know each other and explore whether coaching feels like the right support for you.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-7">
+                <!-- Step 1 -->
+                <div class="bg-[#FDFBF7] p-8 rounded-2xl border border-stone-200/70 flex flex-col">
+                    <span class="w-10 h-10 rounded-full bg-teal-800 text-white font-semibold text-sm flex items-center justify-center mb-5">1</span>
+                    <h3 class="serif text-2xl text-stone-900 mb-3">Share Where You Are</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        Talk openly about your current routines, what feels overwhelming, and the habits or areas of wellbeing you would like to focus on.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-[#FDFBF7] p-8 rounded-2xl border border-stone-200/70 flex flex-col">
+                    <span class="w-10 h-10 rounded-full bg-teal-800 text-white font-semibold text-sm flex items-center justify-center mb-5">2</span>
+                    <h3 class="serif text-2xl text-stone-900 mb-3">Clarify Your Goals</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        We will explore what matters most to you right now, what may be getting in the way, and how collaborative coaching could support you.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-[#FDFBF7] p-8 rounded-2xl border border-stone-200/70 flex flex-col">
+                    <span class="w-10 h-10 rounded-full bg-teal-800 text-white font-semibold text-sm flex items-center justify-center mb-5">3</span>
+                    <h3 class="serif text-2xl text-stone-900 mb-3">Decide With Zero Pressure</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        Ask any questions you have about working together, then take all the time you need to decide — with zero obligation and no hard sell.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Does This Sound Like You? -->
+    <section class="py-20 md:py-24 bg-[#FDFBF7]">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="bg-white rounded-3xl p-8 sm:p-12 md:p-14 shadow-sm border border-stone-200/80">
+                <div class="grid md:grid-cols-12 gap-10 items-center">
+                    <div class="md:col-span-5">
+                        <span class="text-teal-700 uppercase tracking-widest text-xs font-bold mb-2 block">Who This Is For</span>
+                        <h2 class="serif text-4xl md:text-5xl text-stone-900 mb-4 leading-tight">Does This Sound Like You?</h2>
+                        <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
+                            I specialise in supporting <strong>women in their 40s and beyond</strong> navigating busy lives, shifting priorities, and everyday demands &mdash; while welcoming <strong>all adults</strong> who want supportive, practical coaching.
+                        </p>
+                    </div>
+
+                    <div class="md:col-span-7">
+                        <ul class="space-y-4 text-stone-700 text-sm sm:text-base">
+                            <li class="flex items-start gap-3.5">
+                                <span class="material-symbols-outlined text-teal-700 text-xl mt-0.5 shrink-0">check_circle</span>
+                                <span>You often feel <strong>overwhelmed</strong> by work, family, and daily responsibilities, leaving little headspace for yourself.</span>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                                <span class="material-symbols-outlined text-teal-700 text-xl mt-0.5 shrink-0">check_circle</span>
+                                <span>You are used to <strong>putting everyone else first</strong> and find yourself at the bottom of your own priority list.</span>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                                <span class="material-symbols-outlined text-teal-700 text-xl mt-0.5 shrink-0">check_circle</span>
+                                <span>You know what you would like to change, yet <strong>struggle to sustain healthy routines</strong> once life gets busy.</span>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                                <span class="material-symbols-outlined text-teal-700 text-xl mt-0.5 shrink-0">check_circle</span>
+                                <span>You are tired of rigid, one-size-fits-all plans and want <strong>collaborative accountability</strong> tailored to your real life.</span>
+                            </li>
+                        </ul>
+
+                        <div class="mt-8 pt-6 border-t border-stone-100">
+                            <a href="#book-call" class="inline-flex items-center gap-2 px-7 py-3.5 bg-teal-800 text-white text-sm font-medium rounded-full hover:bg-teal-900 transition-all shadow-md">
+                                <span>Book Your Complimentary Discovery Call</span>
+                                <span class="material-symbols-outlined text-base">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Imagine If You Could... -->
+    <section class="py-20 md:py-24 bg-teal-900 text-teal-50 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-1/3 h-full bg-teal-800/30 blur-3xl rounded-full -translate-x-1/2 pointer-events-none"></div>
+
+        <div class="container mx-auto px-6 max-w-5xl relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-teal-300 uppercase tracking-widest text-xs font-bold mb-2 block">What We Work Towards</span>
+                <h2 class="serif text-4xl md:text-5xl text-white mb-4">Imagine If You Could&hellip;</h2>
+                <p class="text-teal-100 text-base leading-relaxed">
+                    Small, realistic steps add up over time. Together, we focus on practical changes that fit your lifestyle.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/15">
+                    <div class="w-11 h-11 rounded-full bg-teal-800/80 text-teal-200 flex items-center justify-center mb-5">
+                        <span class="material-symbols-outlined">self_care</span>
+                    </div>
+                    <h3 class="serif text-2xl text-white mb-2.5">Prioritise Yourself Without Guilt</h3>
+                    <p class="text-teal-100 text-sm leading-relaxed">
+                        Create intentional space in your week for rest, movement, and self-care while honouring the other commitments in your life.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/15">
+                    <div class="w-11 h-11 rounded-full bg-teal-800/80 text-teal-200 flex items-center justify-center mb-5">
+                        <span class="material-symbols-outlined">task_alt</span>
+                    </div>
+                    <h3 class="serif text-2xl text-white mb-2.5">Build Habits That Actually Stick</h3>
+                    <p class="text-teal-100 text-sm leading-relaxed">
+                        Move away from all-or-nothing cycles and design manageable everyday routines you can keep up even during demanding weeks.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/15">
+                    <div class="w-11 h-11 rounded-full bg-teal-800/80 text-teal-200 flex items-center justify-center mb-5">
+                        <span class="material-symbols-outlined">lightbulb</span>
+                    </div>
+                    <h3 class="serif text-2xl text-white mb-2.5">Feel Clearer &amp; More Focused</h3>
+                    <p class="text-teal-100 text-sm leading-relaxed">
+                        Explore what has been holding you back, challenge unhelpful thinking patterns, and gain clarity on the next step that matters most.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/15">
+                    <div class="w-11 h-11 rounded-full bg-teal-800/80 text-teal-200 flex items-center justify-center mb-5">
+                        <span class="material-symbols-outlined">handshake</span>
+                    </div>
+                    <h3 class="serif text-2xl text-white mb-2.5">Have Dedicated Accountability</h3>
+                    <p class="text-teal-100 text-sm leading-relaxed">
+                        Work with a warm, non-judgemental coach in your corner to review progress, adapt when life shifts, and help you follow through.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How Coaching Works -->
+    <section class="py-20 md:py-24 bg-[#FDFBF7]">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-teal-700 uppercase tracking-widest text-xs font-bold mb-2 block">A Collaborative Process</span>
+                <h2 class="serif text-4xl md:text-5xl text-stone-900 mb-4">How Coaching Works</h2>
+                <p class="text-stone-600 text-base leading-relaxed">
+                    Coaching is collaborative: I do not prescribe a one-size-fits-all plan. My approach combines health and wellbeing coaching, mindset work, NLP-informed techniques and personalised accountability.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+                <div class="bg-white p-6 rounded-2xl border border-stone-200/80 shadow-sm">
+                    <span class="inline-flex w-9 h-9 rounded-full bg-teal-50 text-teal-800 font-semibold text-sm items-center justify-center border border-teal-100 mb-4">1</span>
+                    <h3 class="serif text-xl text-stone-900 mb-2">Explore</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Explore your goals and current routines.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-stone-200/80 shadow-sm">
+                    <span class="inline-flex w-9 h-9 rounded-full bg-teal-50 text-teal-800 font-semibold text-sm items-center justify-center border border-teal-100 mb-4">2</span>
+                    <h3 class="serif text-xl text-stone-900 mb-2">Identify</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Identify obstacles and opportunities.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-stone-200/80 shadow-sm">
+                    <span class="inline-flex w-9 h-9 rounded-full bg-teal-50 text-teal-800 font-semibold text-sm items-center justify-center border border-teal-100 mb-4">3</span>
+                    <h3 class="serif text-xl text-stone-900 mb-2">Agree Actions</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Agree small, realistic actions.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-stone-200/80 shadow-sm">
+                    <span class="inline-flex w-9 h-9 rounded-full bg-teal-50 text-teal-800 font-semibold text-sm items-center justify-center border border-teal-100 mb-4">4</span>
+                    <h3 class="serif text-xl text-stone-900 mb-2">Build Consistency</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Review progress, adjust and build consistency.</p>
+                </div>
+            </div>
+
+            <!-- Optional Breathwork Note -->
+            <div class="bg-teal-50/70 border border-teal-200/60 rounded-2xl p-6 flex items-start gap-4 max-w-3xl mx-auto">
+                <span class="material-symbols-outlined text-teal-800 text-2xl mt-0.5 shrink-0">air</span>
+                <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+                    <strong>Optional Breathwork Integration:</strong> Where appropriate and helpful to your goals, practical Oxygen Advantage&reg; breathing-awareness and gentle relaxation techniques can also be included as part of your coaching.
+                </p>
+            </div>
+
+            <!-- Coaching Disclaimer -->
+            <p class="text-center text-xs sm:text-sm text-stone-500 max-w-2xl mx-auto mt-8 italic">
+                Coaching can complement advice from healthcare professionals, but does not replace medical care, nutrition treatment or psychological therapy.
+            </p>
+        </div>
+    </section>
+
+    <!-- Meet Divya & Verified Credentials -->
+    <section class="py-20 md:py-24 bg-white border-y border-stone-200/70">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="grid md:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Portrait -->
+                <div class="md:col-span-5 relative group max-w-sm mx-auto md:max-w-none w-full">
+                    <div class="absolute top-3 -left-3 w-full h-full border-2 border-teal-100 rounded-2xl z-0"></div>
+                    <img src="about.jpg" onerror="this.src='https://placehold.co/600x760/f0f9ff/0f766e?text=Meet+Divya'" alt="Divya, Founder of Elevate Holistic" class="relative z-10 w-full rounded-2xl shadow-lg object-cover aspect-[3/4]">
+                </div>
+
+                <!-- Bio -->
+                <div class="md:col-span-7">
+                    <span class="text-teal-700 uppercase tracking-widest text-xs font-bold mb-2 block">Your Coach</span>
+                    <h2 class="serif text-4xl md:text-5xl text-stone-900 mb-5">Meet Divya</h2>
+                    <div class="space-y-4 text-stone-600 text-base leading-relaxed">
+                        <p>
+                            Hello, I am <strong>Divya</strong>, founder of Elevate Holistic. I have over 20 years&rsquo; experience as a practising optometrist and have developed a strong interest in how everyday habits, mindset and self-care influence our sense of wellbeing.
+                        </p>
+                        <p>
+                            Alongside my healthcare background, I have completed health and wellbeing coaching training leading to an EMCC-approved certification (Health Coaching Skills Programme &mdash; TPC Health, an EMCC EQA-accredited programme). I am also a practitioner member of the UK Reiki Federation and have completed Oxygen Advantage&reg; breathwork training.
+                        </p>
+                        <p>
+                            My approach is warm, practical and personalised &mdash; creating a supportive space where you feel heard, encouraged and empowered to take realistic steps forward.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Verified Credential Logo Cards -->
+            <div class="mt-14 pt-10 border-t border-stone-100">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <!-- Logo Card 1: EMCC -->
+                    <div class="bg-white rounded-2xl border border-stone-200/80 shadow-sm p-6 flex flex-col items-center text-center">
+                        <div class="h-24 w-full flex items-center justify-center mb-4">
+                            <img src="EMCC_logo.jpg" alt="European Mentoring and Coaching Council logo" class="max-h-20 max-w-full object-contain">
+                        </div>
+                        <p class="text-sm font-medium text-stone-700 leading-snug">EMCC-Approved Coaching Programme</p>
+                    </div>
+
+                    <!-- Logo Card 2: Oxygen Advantage -->
+                    <div class="bg-white rounded-2xl border border-stone-200/80 shadow-sm p-6 flex flex-col items-center text-center">
+                        <div class="h-24 w-full flex items-center justify-center mb-4">
+                            <img src="Oxygenlogo.jpg" alt="Oxygen Advantage logo" class="max-h-20 max-w-full object-contain">
+                        </div>
+                        <p class="text-sm font-medium text-stone-700 leading-snug">Oxygen Advantage Breathwork Training</p>
+                    </div>
+
+                    <!-- Logo Card 3: UK Reiki Federation -->
+                    <div class="bg-white rounded-2xl border border-stone-200/80 shadow-sm p-6 flex flex-col items-center text-center">
+                        <div class="h-24 w-full flex items-center justify-center mb-4">
+                            <img src="UK-Reiki-Fed-Logo.png" alt="UK Reiki Federation logo" class="max-h-20 max-w-full object-contain">
+                        </div>
+                        <p class="text-sm font-medium text-stone-700 leading-snug">Member, UK Reiki Federation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Still Not Sure About Booking? (FAQs) -->
+    <section class="py-20 md:py-24 bg-[#FDFBF7]">
+        <div class="container mx-auto px-6 max-w-3xl">
+            <div class="text-center mb-12">
+                <span class="text-teal-700 uppercase tracking-widest text-xs font-bold mb-2 block">FAQ</span>
+                <h2 class="serif text-4xl md:text-5xl text-stone-900">Still Not Sure About Booking?</h2>
+            </div>
+
+            <div class="space-y-3">
+                <!-- FAQ 1 -->
+                <details class="group bg-white rounded-2xl border border-stone-200/80 px-6 py-5" open>
+                    <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                        <h3 class="serif text-2xl text-stone-900">Will I be pressured into buying something on the discovery call?</h3>
+                        <span class="material-symbols-outlined text-teal-700 faq-icon transition-transform duration-200 shrink-0">expand_more</span>
+                    </summary>
+                    <p class="text-stone-600 text-sm sm:text-base leading-relaxed mt-3 pt-3 border-t border-stone-100">
+                        Not at all. The discovery call is simply a friendly, no-obligation 30-minute conversation to explore your goals, answer your questions and see whether coaching feels like a good fit for you. There is zero sales pressure and you are welcome to take time to think it over.
+                    </p>
+                </details>
+
+                <!-- FAQ 2 -->
+                <details class="group bg-white rounded-2xl border border-stone-200/80 px-6 py-5">
+                    <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                        <h3 class="serif text-2xl text-stone-900">Is coaching only for women over 40?</h3>
+                        <span class="material-symbols-outlined text-teal-700 faq-icon transition-transform duration-200 shrink-0">expand_more</span>
+                    </summary>
+                    <p class="text-stone-600 text-sm sm:text-base leading-relaxed mt-3 pt-3 border-t border-stone-100">
+                        No. Women in their 40s and beyond are my main coaching speciality, but my coaching is open to all adults who want support building healthier routines, confidence and sustainable habits.
+                    </p>
+                </details>
+
+                <!-- FAQ 3 -->
+                <details class="group bg-white rounded-2xl border border-stone-200/80 px-6 py-5">
+                    <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                        <h3 class="serif text-2xl text-stone-900">What is the difference between coaching and Reiki?</h3>
+                        <span class="material-symbols-outlined text-teal-700 faq-icon transition-transform duration-200 shrink-0">expand_more</span>
+                    </summary>
+                    <p class="text-stone-600 text-sm sm:text-base leading-relaxed mt-3 pt-3 border-t border-stone-100">
+                        Reiki offers dedicated time for relaxation and reflection. Coaching is a practical, conversational process that helps you set goals, explore barriers, take action and stay accountable. You can book either service independently.
+                    </p>
+                </details>
+
+                <!-- FAQ 4 -->
+                <details class="group bg-white rounded-2xl border border-stone-200/80 px-6 py-5">
+                    <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                        <h3 class="serif text-2xl text-stone-900">How do coaching sessions take place?</h3>
+                        <span class="material-symbols-outlined text-teal-700 faq-icon transition-transform duration-200 shrink-0">expand_more</span>
+                    </summary>
+                    <p class="text-stone-600 text-sm sm:text-base leading-relaxed mt-3 pt-3 border-t border-stone-100">
+                        Coaching sessions can take place online via video call from the comfort of your home or workspace, or in person in Pinner, London, depending on what works best for you.
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discovery Call Booking Form -->
+    <section id="book-call" class="py-20 md:py-24 bg-white border-t border-stone-200/70">
+        <div class="container mx-auto px-6 max-w-3xl">
+            <div class="text-center mb-10">
+                <span class="text-teal-700 uppercase tracking-widest text-xs font-bold mb-2 block">Complimentary 30-Minute Chat</span>
+                <h2 class="serif text-4xl md:text-5xl text-stone-900 mb-3">Book Your Free Discovery Call</h2>
+                <p class="text-stone-600 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">
+                    Fill in your details below and I will be in touch to arrange a time that suits you. No obligation and zero sales pressure.
+                </p>
+            </div>
+
+            <div class="bg-[#FDFBF7] p-8 md:p-10 rounded-3xl shadow-lg border border-stone-200/80">
+                <form class="space-y-6" action="https://formspree.io/f/mzdezkdg" method="POST">
+                    <input type="hidden" name="service" value="Complimentary Coaching Discovery Call">
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label for="name" class="text-xs font-bold uppercase tracking-widest text-stone-500">Name</label>
+                            <input id="name" type="text" name="name" placeholder="Your Name" class="w-full px-4 py-3 bg-white border border-stone-200 rounded-lg focus:outline-none focus:border-teal-600 focus:ring-1 focus:ring-teal-600 transition-all" required>
+                        </div>
+                        <div class="space-y-2">
+                            <label for="email" class="text-xs font-bold uppercase tracking-widest text-stone-500">Email</label>
+                            <input id="email" type="email" name="email" placeholder="email@address.com" class="w-full px-4 py-3 bg-white border border-stone-200 rounded-lg focus:outline-none focus:border-teal-600 focus:ring-1 focus:ring-teal-600 transition-all" required>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label for="phone" class="text-xs font-bold uppercase tracking-widest text-stone-500">WhatsApp / Phone (Optional)</label>
+                            <input id="phone" type="tel" name="phone" placeholder="e.g. 07123 456789" class="w-full px-4 py-3 bg-white border border-stone-200 rounded-lg focus:outline-none focus:border-teal-600 focus:ring-1 focus:ring-teal-600 transition-all">
+                        </div>
+
+                        <div class="space-y-2">
+                            <label for="chat-format" class="text-xs font-bold uppercase tracking-widest text-stone-500">Preferred Chat Format</label>
+                            <select id="chat-format" name="preferred_chat_format" class="w-full px-4 py-3 bg-white border border-stone-200 rounded-lg text-stone-800 focus:outline-none focus:border-teal-600 focus:ring-1 focus:ring-teal-600 transition-all" required>
+                                <option value="" disabled selected>Please select a format...</option>
+                                <option value="Online Video Call">Online Video Call</option>
+                                <option value="Phone Call">Phone Call</option>
+                                <option value="WhatsApp Message First">WhatsApp Message First</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label for="message" class="text-xs font-bold uppercase tracking-widest text-stone-500">What would you most like support with right now?</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Share a little about what you'd like to work on and any preferred days or times..." class="w-full px-4 py-3 bg-white border border-stone-200 rounded-lg focus:outline-none focus:border-teal-600 focus:ring-1 focus:ring-teal-600 transition-all"></textarea>
+                        <p class="text-xs text-stone-400">Please avoid sharing sensitive medical details through this enquiry form.</p>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 bg-teal-800 text-white font-medium rounded-lg hover:bg-teal-900 transition-all shadow-md flex justify-center items-center gap-2">
+                        <span>Request Your Free Discovery Call</span>
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Direct Contact Links -->
+            <div class="mt-10 flex flex-col sm:flex-row justify-center items-center gap-8 text-center sm:text-left">
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest text-stone-400 mb-1">Email</p>
+                    <a href="mailto:divyamehtashah@gmail.com" class="text-stone-700 hover:text-teal-700 font-medium">divyamehtashah@gmail.com</a>
+                </div>
+                <div class="hidden sm:block w-px h-8 bg-stone-200"></div>
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest text-stone-400 mb-1">WhatsApp / Call</p>
+                    <a href="https://wa.me/447887654815" class="text-stone-700 hover:text-teal-700 font-medium">+44 7887 654815</a>
+                </div>
+            </div>
+            <p class="text-center text-xs text-stone-400 mt-6">Online via video call &bull; In person in Pinner, London</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-stone-400 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex flex-col items-center justify-center mb-6">
+                <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-teal-500 text-3xl">spa</span>
+                    <span class="serif text-2xl text-stone-100 tracking-wider">Elevate</span>
+                </div>
+                <span class="text-[11px] uppercase tracking-[0.25em] text-stone-500 mt-1">Holistic Wellbeing</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-x-7 gap-y-3 mb-6 text-sm font-medium">
+                <a href="index.html" class="hover:text-teal-400 transition-colors">Home</a>
+                <a href="index.html#about" class="hover:text-teal-400 transition-colors">About</a>
+                <a href="index.html#reiki" class="hover:text-teal-400 transition-colors">Reiki</a>
+                <a href="coaching.html" class="text-teal-400 hover:text-teal-300 transition-colors">Coaching</a>
+                <a href="index.html#breathwork" class="hover:text-teal-400 transition-colors">Breathwork</a>
+                <a href="index.html#contact" class="hover:text-teal-400 transition-colors">Contact / Book</a>
+                <a href="https://www.instagram.com/elevate_yourself_withdivya/" target="_blank" rel="noopener noreferrer" class="hover:text-teal-400 transition-colors">Instagram</a>
+            </div>
+            <p class="text-xs text-stone-500 max-w-2xl mx-auto leading-relaxed mb-4">
+                Coaching, Reiki and breathwork are complementary wellbeing services and can complement advice from healthcare professionals, but do not replace medical care, diagnosis, nutrition treatment or psychological therapy.
+            </p>
+            <p class="text-xs text-stone-600">
+                &copy; 2026 Elevate Holistic Wellbeing &bull; Divya Mehta Shah. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
